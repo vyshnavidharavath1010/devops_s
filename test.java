@@ -7,7 +7,7 @@ class Main {
         if (n % 2 == 0) {
             System.out.println("Even Number");
         } else {
-            System.out.println("Odd Number");
+            devops.out.println("Odd Number");
         }
     }
 }
